@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,035 · **Forks**: 1,052 · **Open issues**: 367 · **Contributors**: 63
+- **Stars**: 18,038 · **Forks**: 1,052 · **Open issues**: 367 · **Contributors**: 63
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 1 | 9 |
-| 90d | 2026-09-14 | 0 | 0 | 3 | 0 | 2 | 9 |
-| last180d | 2026-06-16 | 1 | 0 | 7 | 0 | 3 | 16 |
-| 360d | 2025-12-18 | 3 | 4 | 8 | 4 | 4 | 73 |
-| last720d | 2024-12-23 | 7 | 21 | 8 | 25 | 5 | 337 |
+| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 1 | 9 |
+| 90d | 2026-09-15 | 0 | 0 | 3 | 0 | 2 | 9 |
+| last180d | 2026-06-17 | 0 | 0 | 7 | 0 | 3 | 16 |
+| 360d | 2025-12-19 | 3 | 4 | 8 | 4 | 4 | 73 |
+| last720d | 2024-12-24 | 7 | 21 | 8 | 25 | 5 | 337 |
 
 ## Release assets
 
@@ -75,6 +75,25 @@ Lowest-scoring checks:
 | [asciinema-x86_64-unknown-linux-gnu](https://github.com/asciinema/asciinema/releases/download/v3.2.1/asciinema-x86_64-unknown-linux-gnu) | 7.6 MiB | `native/linux/x64/glibc` |
 | [asciinema-x86_64-unknown-linux-musl](https://github.com/asciinema/asciinema/releases/download/v3.2.1/asciinema-x86_64-unknown-linux-musl) | 7.8 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **131** distros on [repology.org](https://repology.org/project/asciinema). **37** are ✅ on the latest upstream release, **88** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.4.0` | ⚠️ outdated |
+| Debian 14 | `2.4.0` | ⚠️ outdated |
+| Debian 13 | `2.4.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.4.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.4.0` | ⚠️ outdated |
+| Arch | `3.2.1` | ✅ latest |
+| Homebrew | `3.2.1` | ✅ latest |
+| Fedora rawhide | `3.2.0` | ⚠️ outdated |
+| Nix unstable | `3.2.1` | ✅ latest |
+| Void | `3.2.0` | ⚠️ outdated |
+| Alpine edge | `3.2.1` | ✅ latest |
+| openSUSE Tumbleweed | `3.2.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for asciinema lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `asciinema` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +103,4 @@ Install metadata for asciinema lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T12:13:28Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:00:54Z._
