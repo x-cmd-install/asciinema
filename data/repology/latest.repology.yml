@@ -1,52 +1,19 @@
-- repo: nix_stable_25_05
-  srcname: asciinema_3
-  visiblename: asciinema
-  version: 3.0.0-rc4
-  origversion: 3.0.0-rc.4
-  status: outdated
-  summary: Terminal session recorder and the best companion of asciinema.org
-  maintainers:
-    - jiri@stefka.eu
-    - elevenaka11@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_25_11
+- repo: debian_13
+  subrepo: trixie/main
   srcname: asciinema
+  binnames:
+    - asciinema
   visiblename: asciinema
   version: 2.4.0
-  origversion: null
-  status: legacy
-  summary: Terminal session recorder and the best companion of asciinema.org
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-3.0-or-later
-- repo: arch
-  subrepo: extra
-  srcname: asciinema
-  binname: asciinema
-  visiblename: asciinema
-  version: 3.2.1
-  origversion: 3.2.1-1
-  status: newest
-  summary: Record and share terminal sessions
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_23
-  subrepo: community
-  srcname: asciinema
-  binname: asciinema-doc
-  visiblename: asciinema-doc
-  version: 2.4.0
-  origversion: 2.4.0-r3
+  origversion: 2.4.0-1
   status: outdated
-  summary: Command line recorder for the asciinema.org service (documentation)
   maintainers:
-    - achill@achill.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: raspbian_testing
-  subrepo: main
+    - gfa@zumbi.com.ar
+    - josue@debian.org
+  categories:
+    - utils
+- repo: debian_14
+  subrepo: forky/main
   srcname: asciinema
   binnames:
     - asciinema
@@ -107,6 +74,20 @@
     - fabian@affolter-engineering.ch
   licenses:
     - GPL-3.0-or-later
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: asciinema
+  binnames:
+    - asciinema
+  visiblename: asciinema
+  version: 2.4.0
+  origversion: 2.4.0-1.1
+  status: outdated
+  maintainers:
+    - gfa@zumbi.com.ar
+    - josue@debian.org
+  categories:
+    - utils
 - repo: alpine_3_19
   subrepo: community
   srcname: asciinema
@@ -224,6 +205,33 @@
     - fossdd@pwned.life
   licenses:
     - GPL-3.0-or-later
+- repo: deepin_25
+  subrepo: community
+  srcname: asciinema
+  binnames:
+    - asciinema
+  visiblename: asciinema
+  version: 2.4.0
+  origversion: 2.4.0-1
+  status: outdated
+  maintainers:
+    - gfa@zumbi.com.ar
+    - josue@debian.org
+  categories:
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: asciinema
+  binnames:
+    - asciinema
+  visiblename: asciinema
+  version: 2.0.2
+  origversion: 2.0.2-2
+  status: outdated
+  maintainers:
+    - josue@debian.org
+  categories:
+    - utils
 - repo: alpine_3_22
   subrepo: community
   srcname: asciinema
@@ -272,6 +280,19 @@
   origversion: 2.4.0-r3
   status: outdated
   summary: Command line recorder for the asciinema.org service
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: asciinema
+  binname: asciinema-doc
+  visiblename: asciinema-doc
+  version: 2.4.0
+  origversion: 2.4.0-r3
+  status: outdated
+  summary: Command line recorder for the asciinema.org service (documentation)
   maintainers:
     - achill@achill.org
   licenses:
@@ -326,6 +347,31 @@
   summary: Command line recorder for the asciinema.org service (documentation)
   maintainers:
     - achill@achill.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: asciinema
+  binnames:
+    - asciinema
+  visiblename: asciinema
+  version: 2.4.0
+  origversion: 2.4.0-1.1
+  status: outdated
+  maintainers:
+    - gfa@zumbi.com.ar
+    - josue@debian.org
+  categories:
+    - utils
+- repo: nix_stable_24_05
+  srcname: asciinema
+  visiblename: asciinema
+  version: 2.4.0
+  origversion: null
+  status: outdated
+  summary: Terminal session recorder and the best companion of asciinema.org
+  maintainers:
+    - contactmeongithubinstead@proton.me
   licenses:
     - GPL-3.0-or-later
 - repo: alpine_3_24
@@ -380,18 +426,6 @@
     - achill@achill.org
   licenses:
     - GPL-3.0-or-later
-- repo: aosc
-  srcname: app-multimedia/asciinema
-  binname: asciinema
-  visiblename: asciinema
-  version: 3.2.1
-  origversion: null
-  status: newest
-  summary: Terminal session recorder, streamer, and player
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
 - repo: alpine_3_25
   subrepo: community
   srcname: asciinema
@@ -528,17 +562,29 @@
     - GPLv3
   categories:
     - Terminals
-- repo: nix_stable_24_05
-  srcname: asciinema
+- repo: aosc
+  srcname: app-multimedia/asciinema
+  binname: asciinema
   visiblename: asciinema
-  version: 2.4.0
+  version: 3.2.1
   origversion: null
-  status: outdated
-  summary: Terminal session recorder and the best companion of asciinema.org
+  status: newest
+  summary: Terminal session recorder, streamer, and player
   maintainers:
-    - contactmeongithubinstead@proton.me
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: arch
+  subrepo: extra
+  srcname: asciinema
+  binname: asciinema
+  visiblename: asciinema
+  version: 3.2.1
+  origversion: 3.2.1-1
+  status: newest
+  summary: Record and share terminal sessions
   licenses:
-    - GPL-3.0-or-later
+    - GPL-3.0-only
 - repo: aur
   srcname: python-asciinema
   binname: python-asciinema
@@ -623,89 +669,6 @@
     - gfa@zumbi.com.ar
   categories:
     - utils
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: asciinema
-  binnames:
-    - asciinema
-  visiblename: asciinema
-  version: 2.4.0
-  origversion: 2.4.0-1
-  status: outdated
-  maintainers:
-    - gfa@zumbi.com.ar
-    - josue@debian.org
-  categories:
-    - utils
-- repo: debian_14
-  subrepo: forky/main
-  srcname: asciinema
-  binnames:
-    - asciinema
-  visiblename: asciinema
-  version: 2.4.0
-  origversion: 2.4.0-1.1
-  status: outdated
-  maintainers:
-    - gfa@zumbi.com.ar
-    - josue@debian.org
-  categories:
-    - utils
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: asciinema
-  binnames:
-    - asciinema
-  visiblename: asciinema
-  version: 2.4.0
-  origversion: 2.4.0-1.1
-  status: outdated
-  maintainers:
-    - gfa@zumbi.com.ar
-    - josue@debian.org
-  categories:
-    - utils
-- repo: deepin_25
-  subrepo: community
-  srcname: asciinema
-  binnames:
-    - asciinema
-  visiblename: asciinema
-  version: 2.4.0
-  origversion: 2.4.0-1
-  status: outdated
-  maintainers:
-    - gfa@zumbi.com.ar
-    - josue@debian.org
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: asciinema
-  binnames:
-    - asciinema
-  visiblename: asciinema
-  version: 2.0.2
-  origversion: 2.0.2-2
-  status: outdated
-  maintainers:
-    - josue@debian.org
-  categories:
-    - utils
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: asciinema
-  binnames:
-    - asciinema
-  visiblename: asciinema
-  version: 2.4.0
-  origversion: 2.4.0-1.1
-  status: outdated
-  maintainers:
-    - gfa@zumbi.com.ar
-    - josue@debian.org
-  categories:
-    - utils
 - repo: epel_7
   srcname: asciinema
   visiblename: asciinema
@@ -784,6 +747,22 @@
   categories:
     - Unspecified
 - repo: fedora_43
+  subrepo: updates
+  srcname: asciinema
+  binnames:
+    - asciinema
+    - asciinema-debuginfo
+    - asciinema-debugsource
+  visiblename: asciinema
+  version: 3.0.0
+  origversion: 3.0.0-8.fc43
+  status: outdated
+  summary: Terminal session recorder, streamer and player
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_43
   subrepo: release
   srcname: asciinema
   binnames:
@@ -799,7 +778,7 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_43
+- repo: fedora_44
   subrepo: updates
   srcname: asciinema
   binnames:
@@ -808,7 +787,7 @@
     - asciinema-debugsource
   visiblename: asciinema
   version: 3.0.0
-  origversion: 3.0.0-8.fc43
+  origversion: 3.0.0-9.fc44
   status: outdated
   summary: Terminal session recorder, streamer and player
   licenses:
@@ -831,38 +810,6 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: updates
-  srcname: asciinema
-  binnames:
-    - asciinema
-    - asciinema-debuginfo
-    - asciinema-debugsource
-  visiblename: asciinema
-  version: 3.0.0
-  origversion: 3.0.0-8.fc44
-  status: outdated
-  summary: Terminal session recorder, streamer and player
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: asciinema
-  binnames:
-    - asciinema
-    - asciinema-debuginfo
-    - asciinema-debugsource
-  visiblename: asciinema
-  version: 3.2.0
-  origversion: 3.2.0-5.fc45
-  status: outdated
-  summary: Terminal session recorder, streamer and player
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
 - repo: fedora_45
   subrepo: release
   srcname: asciinema
@@ -879,17 +826,22 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: nix_stable_24_11
+- repo: fedora_45
+  subrepo: updates
   srcname: asciinema
+  binnames:
+    - asciinema
+    - asciinema-debuginfo
+    - asciinema-debugsource
   visiblename: asciinema
-  version: 2.4.0
-  origversion: null
+  version: 3.2.0
+  origversion: 3.2.0-6.fc45
   status: outdated
-  summary: Terminal session recorder and the best companion of asciinema.org
-  maintainers:
-    - fallback-mnt-nix@repology
+  summary: Terminal session recorder, streamer and player
   licenses:
     - GPL-3.0-or-later
+  categories:
+    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: asciinema
@@ -1002,34 +954,6 @@
     - josue@debian.org
   categories:
     - utils
-- repo: nix_unstable
-  srcname: asciinema
-  visiblename: asciinema
-  version: 3.2.1
-  origversion: null
-  status: newest
-  summary: Terminal session recorder and the best companion of asciinema.org
-  maintainers:
-    - jiri@stefka.eu
-    - elevenaka11@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: asciinema
-  binnames:
-    - asciinema
-  visiblename: asciinema
-  version: 2.1.0
-  origversion: 2.1.0-1
-  status: outdated
-  summary: Terminal session recorder
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - GPLv3+
-  categories:
-    - Terminals
 - repo: kiss_community
   subrepo: community
   srcname: asciinema
@@ -1140,6 +1064,51 @@
   summary: Record and share terminal sessions
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_24_11
+  srcname: asciinema
+  visiblename: asciinema
+  version: 2.4.0
+  origversion: null
+  status: outdated
+  summary: Terminal session recorder and the best companion of asciinema.org
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_25_05
+  srcname: asciinema
+  visiblename: asciinema
+  version: 2.4.0
+  origversion: null
+  status: legacy
+  summary: Terminal session recorder and the best companion of asciinema.org
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_25_05
+  srcname: asciinema_3
+  visiblename: asciinema
+  version: 3.0.0-rc4
+  origversion: 3.0.0-rc.4
+  status: outdated
+  summary: Terminal session recorder and the best companion of asciinema.org
+  maintainers:
+    - jiri@stefka.eu
+    - elevenaka11@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_25_11
+  srcname: asciinema
+  visiblename: asciinema
+  version: 2.4.0
+  origversion: null
+  status: legacy
+  summary: Terminal session recorder and the best companion of asciinema.org
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_stable_25_11
   srcname: asciinema_3
   visiblename: asciinema
@@ -1165,6 +1134,18 @@
   licenses:
     - GPL-3.0-or-later
 - repo: nix_stable_26_11
+  srcname: asciinema
+  visiblename: asciinema
+  version: 3.2.1
+  origversion: null
+  status: newest
+  summary: Terminal session recorder and the best companion of asciinema.org
+  maintainers:
+    - jiri@stefka.eu
+    - elevenaka11@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_unstable
   srcname: asciinema
   visiblename: asciinema
   version: 3.2.1
@@ -1450,6 +1431,36 @@
     - josue@debian.org
   categories:
     - utils
+- repo: raspbian_testing
+  subrepo: main
+  srcname: asciinema
+  binnames:
+    - asciinema
+  visiblename: asciinema
+  version: 2.4.0
+  origversion: 2.4.0-1.1
+  status: outdated
+  maintainers:
+    - gfa@zumbi.com.ar
+    - josue@debian.org
+  categories:
+    - utils
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: asciinema
+  binnames:
+    - asciinema
+  visiblename: asciinema
+  version: 2.1.0
+  origversion: 2.1.0-1
+  status: outdated
+  summary: Terminal session recorder
+  maintainers:
+    - alexander@mezon.ru
+  licenses:
+    - GPLv3+
+  categories:
+    - Terminals
 - repo: rosa_13
   subrepo: contrib/release
   srcname: asciinema
@@ -1696,14 +1707,3 @@
   summary: free and open source suite of tools for recording, replaying, and sharing terminal sessions
   licenses:
     - GNU General Public License, version 3.0
-- repo: nix_stable_25_05
-  srcname: asciinema
-  visiblename: asciinema
-  version: 2.4.0
-  origversion: null
-  status: legacy
-  summary: Terminal session recorder and the best companion of asciinema.org
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-3.0-or-later
